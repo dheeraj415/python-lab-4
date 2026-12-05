@@ -1,0 +1,43 @@
+Sample Case 1 of  Eligible Students
+Input:
+5
+Rahul 85 90
+Aman 55 80
+Priya 90 95
+Riya 70 75
+Karan 80 60
+Output:
+ Name  Marks  Attendance
+Priya     90          95
+Rahul     85          90
+ Riya     70          75
+Total Eligible Count: 3
+
+
+Sample Case 2 of No Eligible Students
+Input:
+3
+Aman 59 90
+Rahul 80 74
+Priya 40 50
+Output:
+No Eligible Students
+Total Eligible Count: 0
+
+
+Sample Case 3 of Tied Marks
+Input:
+5
+Zoya 85 90
+Rahul 70 80
+Aman 85 95
+Neha 85 75
+Karan 60 75
+Output:
+ Name  Marks  Attendance
+ Aman     85          95
+ Neha     85          75
+ Zoya     85          90
+Rahul     70          80
+Karan     60          75
+Total Eligible Count: 5
