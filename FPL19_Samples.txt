@@ -1,0 +1,35 @@
+SAMPLE CASE 1
+Input:
+5
+10 20 30 40 50
+
+Output:
+Maximum: 50
+Minimum: 10
+Mean: 30.00
+Elements at odd indices: [20 40]
+Array after adding 5: [15 25 35 45 55]
+
+SAMPLE CASE TWO WHERE THERE ARE NEGATIVE NUMBERS AND ZERO
+Input:
+6
+-10 0 5 -5 10 0
+
+Output:
+Maximum: 10
+Minimum: -10
+Mean: 0.00
+Elements at odd indices: [ 0 -5  0]
+Array after adding 5: [-5  5 10  0 15  5]
+
+SAMPLE CASE THREE
+Input:
+2
+7 8
+
+Output:
+Maximum: 8
+Minimum: 7
+Mean: 7.50
+Elements at odd indices: [8]
+Array after adding 5: [12 13]
