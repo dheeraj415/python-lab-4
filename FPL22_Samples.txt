@@ -1,0 +1,42 @@
+Sample Case 1: Normal sales
+
+Input:
+4
+Jan 1200
+Feb 1800
+Mar 1500
+Apr 2100
+
+Output:
+Total Sales: 6600.00
+Highest Sales Label: Apr
+Highest Sales: 2100.00
+
+
+Sample Case 2: Tied highest sales
+
+Input:
+4
+West 500.50
+East 750.25
+North 750.25
+South 200
+
+Output:
+Total Sales: 2201.00
+Highest Sales Label: East
+Highest Sales: 750.25
+
+
+Sample Case 3: Zero sales and repeated labels
+
+Input:
+3
+A 0
+B 0
+A 0
+
+Output:
+Total Sales: 0.00
+Highest Sales Label: A
+Highest Sales: 0.00
